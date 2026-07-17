@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Healthy Life Medical Centre - Patient Registration</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 40px 20px;
+        font-family: Arial, sans-serif;
+        background-color: lightgray;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+        box-sizing: border-box;
+      }
+
+      .registration-form {
+        width: 600px;
+        max-width: 100%;
+        background-color: white;
+        border: 3px solid navy;
+        padding: 20px;
+        box-sizing: border-box;
+      }
+
+      .logo {
+        display: block;
+        margin: 0 auto 15px;
+        width: 120px;
+        height: auto;
+      }
+
+      h1 {
+        color: darkgreen;
+        text-align: center;
+        margin: 0 0 20px;
+        font-size: 24px;
+      }
+
+      label {
+        font-weight: bold;
+        display: block;
+        margin-top: 12px;
+        margin-bottom: 6px;
+      }
+
+      input,
+      select,
+      textarea {
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+        margin-bottom: 8px;
+      }
+
+      .option-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-bottom: 8px;
+      }
+
+      .option-group label {
+        font-weight: normal;
+        display: flex;
+        align-items: center;
+        gap: 5px;
+      }
+
+      .button-row {
+        display: flex;
+        gap: 10px;
+        margin-top: 15px;
+      }
+
+      .btn {
+        background-color: green;
+        color: white;
+        padding: 10px;
+        border: none;
+        cursor: pointer;
+        flex: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <form class="registration-form">
+<img src="data:image/png;base64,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" alt="Healthy Life Medical Centre logo" class="logo" />
+      <h1>Healthy Life Medical Centre - Patient Registration Form</h1>
+
+      <label for="fullname">Patient Full Name</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="Enter your email" required />
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" placeholder="Create a password" required />
+
+      <label for="dob">Date of Birth</label>
+      <input type="date" id="dob" name="dob" required />
+
+      <label>Gender</label>
+      <div class="option-group">
+        <label><input type="radio" name="gender" value="male" /> Male</label>
+        <label><input type="radio" name="gender" value="female" /> Female</label>
+        <label><input type="radio" name="gender" value="other" /> Other</label>
+      </div>
+
+      <label>Medical Conditions</label>
+      <div class="option-group">
+        <label><input type="checkbox" name="conditions" value="diabetes" /> Diabetes</label>
+        <label><input type="checkbox" name="conditions" value="hypertension" /> Hypertension</label>
+        <label><input type="checkbox" name="conditions" value="asthma" /> Asthma</label>
+        <label><input type="checkbox" name="conditions" value="none" /> None</label>
+      </div>
+
+      <label for="department">Department</label>
+      <select id="department" name="department" required>
+        <option value="">Select a department</option>
+        <option value="general-medicine">General Medicine</option>
+        <option value="pediatrics">Pediatrics</option>
+        <option value="dentistry">Dentistry</option>
+        <option value="laboratory">Laboratory</option>
+      </select>
+
+      <label for="comments">Comments</label>
+      <textarea id="comments" name="comments" rows="4" placeholder="Enter any additional comments"></textarea>
+
+      <div class="button-row">
+        <button type="submit" class="btn">Submit</button>
+        <button type="reset" class="btn">Reset</button>
+      </div>
+    </form>
+  </body>
+</html>
